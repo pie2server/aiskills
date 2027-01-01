@@ -18,6 +18,10 @@ import serve  # noqa: E402
 import validator  # noqa: E402
 
 
+# shortcut: one shared cap, so a flood also pauses real submissions; add a per-person limit if that happens.
+MAX_OPEN_SUBMISSIONS = 20
+
+
 def _gh_api(method, path, token, payload=None):
     data = json.dumps(payload).encode('utf-8') if payload is not None else None
     req = Request(
@@ -33,6 +37,12 @@ def _gh_api(method, path, token, payload=None):
     )
     with urlopen(req, timeout=10) as resp:
         return json.loads(resp.read().decode('utf-8'))
+
+
+def _submissions_full(repo, token):
+    """Count waiting submissions on GitHub, because serverless instances share no memory."""
+    pulls = _gh_api('GET', f'/repos/{repo}/pulls?state=open&per_page=100', token)
+    return sum(p['head']['ref'].startswith('submit-') for p in pulls) >= MAX_OPEN_SUBMISSIONS
 
 
 def _create_github_pr(clean, score, repo, token):
@@ -112,6 +122,9 @@ class handler(BaseHTTPRequestHandler):
         repo = os.environ.get('AISKILLS_GITHUB_REPO', '').strip()
         if token and repo:
             try:
+                if _submissions_full(repo, token):
+                    self._send_json({'ok': False, 'score': result['score'], 'checks': [*result['checks'], {'label': 'Submission limit', 'passed': False, 'detail': 'Too many submissions are waiting for review; please try again later'}]}, 429)
+                    return
                 pr_url = _create_github_pr(clean, result['score'], repo, token)
                 self._send_json({**result, 'pr_url': pr_url}, 200)
                 return

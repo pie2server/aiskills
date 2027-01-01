@@ -11,3 +11,6 @@ jobs:
           persist-credentials: false
       - run: python3 scripts/catalog.py --check
       - run: python3 scripts/check_docs.py
+      - run: python3 scripts/test_serve.py
+      - run: python3 scripts/test_find_skills.py
+      - run: node scripts/test_search.js

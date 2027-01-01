@@ -1,0 +1,2613 @@
+{
+ "updated": "2027-01-01",
+ "plugins": [
+  {
+   "name": "personal",
+   "summary": "Skills installed directly, outside any plugin.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "agent-reach",
+     "summary": "Reads posts, comments, subtitles and other content from online platforms, without posting anything.",
+     "source": "https://github.com/Panniantong/Agent-Reach/tree/main/agent_reach/skill"
+    },
+    {
+     "name": "animate",
+     "summary": "Builds a new animation step by step, from whether it should exist to its timing and exit.",
+     "source": "https://github.com/emilkowalski/skills"
+    },
+    {
+     "name": "animate-expo",
+     "summary": "Builds animations for React Native and Expo apps.",
+     "source": "https://github.com/emilkowalski/skills/tree/main/skills/animate-expo"
+    },
+    {
+     "name": "animation-performance",
+     "summary": "Finds and fixes web animations that stutter or drop frames.",
+     "source": "https://github.com/emilkowalski/skills"
+    },
+    {
+     "name": "animation-vocabulary",
+     "summary": "Turns a vague description of a motion effect into its proper name.",
+     "source": "https://github.com/emilkowalski/skills/tree/main/skills/animation-vocabulary"
+    },
+    {
+     "name": "apple-design",
+     "summary": "Brings Apple's approach to interface design and fluid motion to the web.",
+     "source": "https://github.com/emilkowalski/skills/tree/main/skills/apple-design"
+    },
+    {
+     "name": "ask-emil",
+     "summary": "Points you to the right design or animation skill for your situation.",
+     "source": "https://github.com/emilkowalski/skills/tree/main/skills/ask-emil"
+    },
+    {
+     "name": "ask-sonner",
+     "summary": "Helps install and use Sonner, the React library for pop-up messages.",
+     "source": "https://github.com/emilkowalski/skills/tree/main/skills/ask-sonner"
+    },
+    {
+     "name": "awesome-design-md",
+     "summary": "A library of 134 style descriptions of well-known websites to design from.",
+     "source": "https://github.com/VoltAgent/awesome-design-md"
+    },
+    {
+     "name": "break-ui",
+     "summary": "Tests a screen with awkward data, such as very long names or empty lists, to find what breaks.",
+     "source": "https://github.com/emilkowalski/skills/tree/main/skills/break-ui"
+    },
+    {
+     "name": "choreograph",
+     "summary": "Plans how several elements should move together so they feel like one motion.",
+     "source": "https://github.com/emilkowalski/skills/tree/main/skills/choreograph"
+    },
+    {
+     "name": "emil-design-eng",
+     "summary": "Emil Kowalski's approach to polished interfaces and small details.",
+     "source": "https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng"
+    },
+    {
+     "name": "explainer-video",
+     "summary": "Recreates the look of 100+ well-known YouTube explainer and animation channels.",
+     "source": "https://github.com/doorlessai/explainer-video/tree/main/skills/explainer-video"
+    },
+    {
+     "name": "find-animation-opportunities",
+     "summary": "Finds places where motion would help, and rules out those where it wouldn't.",
+     "source": "https://github.com/emilkowalski/skills"
+    },
+    {
+     "name": "fix-layout-shift",
+     "summary": "Finds and fixes page content that jumps around while loading.",
+     "source": "https://github.com/emilkowalski/skills/tree/main/skills/fix-layout-shift"
+    },
+    {
+     "name": "gestures",
+     "summary": "Builds drag, swipe and sheet interactions that follow the finger.",
+     "source": "https://github.com/emilkowalski/skills/tree/main/skills/gestures"
+    },
+    {
+     "name": "hyperframes",
+     "summary": "The starting point for making videos from HTML with HyperFrames.",
+     "source": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes"
+    },
+    {
+     "name": "hyperframes-cli",
+     "summary": "Runs the HyperFrames command line: create, check, preview and render.",
+     "source": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-cli"
+    },
+    {
+     "name": "hyperframes-registry",
+     "summary": "About 450 ready-made video blocks, such as titles, captions and transitions.",
+     "source": "https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes-registry"
+    },
+    {
+     "name": "impeccable",
+     "summary": "Designs, reviews and polishes websites, dashboards and app screens.",
+     "source": "https://github.com/pbakaus/impeccable/tree/main/.claude/skills/impeccable"
+    },
+    {
+     "name": "improve-animations",
+     "summary": "Reviews a project's animations and writes a ranked plan to improve them.",
+     "source": "https://github.com/emilkowalski/skills/tree/main/skills/improve-animations"
+    },
+    {
+     "name": "interrupt-ui",
+     "summary": "Makes animations respond properly when interrupted halfway.",
+     "source": "https://github.com/emilkowalski/skills"
+    },
+    {
+     "name": "learn-taste",
+     "summary": "Turns your design corrections into written rules for next time.",
+     "source": "https://github.com/emilkowalski/skills/tree/main/skills/learn-taste"
+    },
+    {
+     "name": "media-use",
+     "summary": "Finds or makes music, images, voiceovers and other media for HyperFrames videos.",
+     "source": "https://github.com/heygen-com/hyperframes/tree/main/skills/media-use"
+    },
+    {
+     "name": "mobile-native",
+     "summary": "Small fixes that make a website feel like an installed phone app.",
+     "source": "https://github.com/emilkowalski/skills/tree/main/skills/mobile-native"
+    },
+    {
+     "name": "paper-shaders",
+     "summary": "Adds and troubleshoots Paper Shaders visual effects.",
+     "source": "https://github.com/akillness/jeo-skills/tree/main/.agent-skills/paper-shaders"
+    },
+    {
+     "name": "pick-ui-library",
+     "summary": "Helps choose the right library for a front-end job from a curated list.",
+     "source": "https://github.com/emilkowalski/skills/tree/main/skills/pick-ui-library"
+    },
+    {
+     "name": "prototype",
+     "summary": "Builds several different versions of a UI piece so you can compare them live.",
+     "source": "https://github.com/emilkowalski/skills/tree/main/skills/prototype"
+    },
+    {
+     "name": "remove-animations",
+     "summary": "Finds and removes motion an interface doesn't need.",
+     "source": "https://github.com/emilkowalski/skills"
+    },
+    {
+     "name": "review-animations",
+     "summary": "Strictly reviews animation code for quality.",
+     "source": "https://github.com/emilkowalski/skills"
+    },
+    {
+     "name": "scrolltide-ai-studio",
+     "summary": "Builds scroll-driven websites with pinned scenes, parallax and drawn paths.",
+     "source": "https://github.com/scrolltide/ai-studio-skill/tree/main/skills/scrolltide-ai-studio"
+    },
+    {
+     "name": "security-audit",
+     "summary": "Reviews code for real security weaknesses and suggests the smallest fix.",
+     "source": "https://github.com/cloudflare/security-audit-skill/tree/main/skills/security-audit"
+    },
+    {
+     "name": "style-sampling",
+     "summary": "Makes a new video episode in a proven explainer or true-crime style.",
+     "source": "https://github.com/heygen-com/hyperframes/tree/main/skills/style-sampling"
+    },
+    {
+     "name": "write-swift",
+     "summary": "Guidance for writing modern Swift code for Apple devices.",
+     "source": "https://github.com/emilkowalski/skills/tree/main/skills/write-swift"
+    },
+    {
+     "name": "yt-audit",
+     "summary": "Reviews a YouTube channel and says what to fix first.",
+     "source": "https://github.com/Jakeschincariol/youtube-agent-skill/tree/main/skills/yt-audit"
+    },
+    {
+     "name": "yt-chapters",
+     "summary": "Writes YouTube chapters from a transcript and checks they follow YouTube's rules.",
+     "source": "https://github.com/Jakeschincariol/youtube-agent-skill/tree/main/skills/yt-chapters"
+    },
+    {
+     "name": "yt-comment",
+     "summary": "Drafts replies to YouTube comments in the creator's voice.",
+     "source": "https://github.com/Jakeschincariol/youtube-agent-skill/tree/main/skills/yt-comment"
+    },
+    {
+     "name": "yt-edit",
+     "summary": "Turns a transcript into a list of cuts: silence, filler and retakes.",
+     "source": "https://github.com/Jakeschincariol/youtube-agent-skill/tree/main/skills/yt-edit"
+    },
+    {
+     "name": "yt-package",
+     "summary": "Writes and checks a video's title and thumbnail together.",
+     "source": "https://github.com/Jakeschincariol/youtube-agent-skill/tree/main/skills/yt-package"
+    },
+    {
+     "name": "yt-plan",
+     "summary": "Plans a week or month of uploads around the time you have.",
+     "source": "https://github.com/Jakeschincariol/youtube-agent-skill/tree/main/skills/yt-plan"
+    },
+    {
+     "name": "yt-retention",
+     "summary": "Shows where viewers stop watching and what to change.",
+     "source": "https://github.com/Jakeschincariol/youtube-agent-skill/tree/main/skills/yt-retention"
+    },
+    {
+     "name": "yt-script",
+     "summary": "Writes a full YouTube script from a rough idea, starting with the hook.",
+     "source": "https://github.com/Jakeschincariol/youtube-agent-skill/tree/main/skills/yt-script"
+    },
+    {
+     "name": "yt-seo",
+     "summary": "Writes a video's description, tags and search text.",
+     "source": "https://github.com/Jakeschincariol/youtube-agent-skill/tree/main/skills/yt-seo"
+    },
+    {
+     "name": "yt-shorts",
+     "summary": "Finds moments in a long video that would work as Shorts.",
+     "source": "https://github.com/Jakeschincariol/youtube-agent-skill/tree/main/skills/yt-shorts"
+    },
+    {
+     "name": "yt-viral",
+     "summary": "Finds videos doing unusually well in your niche and explains the pattern.",
+     "source": "https://github.com/Jakeschincariol/youtube-agent-skill/tree/main/skills/yt-viral"
+    }
+   ]
+  },
+  {
+   "name": "anthropic-skills",
+   "summary": "Anthropic's own skills for documents, research and apps.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "android-widget-builder",
+     "summary": "Makes and edits Android widgets for the Claude app."
+    },
+    {
+     "name": "built-in-browser",
+     "summary": "Guidance for using the browser inside the Claude desktop app."
+    },
+    {
+     "name": "chrome-browser",
+     "summary": "Guidance for using Claude in the Chrome browser."
+    },
+    {
+     "name": "computer-use",
+     "summary": "Guidance for working in apps on your computer."
+    },
+    {
+     "name": "deep-research",
+     "summary": "Researches a topic across many sources and compares what they say."
+    },
+    {
+     "name": "docs",
+     "summary": "Creates editable documents that people can share and comment on."
+    },
+    {
+     "name": "docx",
+     "summary": "Creates, reads and edits Word documents.",
+     "source": "https://github.com/anthropics/skills/tree/main/skills/docx"
+    },
+    {
+     "name": "google-workspace",
+     "summary": "Guidance for working with Google Drive, Docs, Sheets and Slides."
+    },
+    {
+     "name": "import-memory",
+     "summary": "Brings memories from another AI assistant into Claude."
+    },
+    {
+     "name": "iphone-widget-builder",
+     "summary": "Makes and edits iPhone and iPad widgets for the Claude app."
+    },
+    {
+     "name": "morning",
+     "summary": "Prepares a morning brief, once or every weekday."
+    },
+    {
+     "name": "pdf",
+     "summary": "Reads, creates, combines and edits PDF files.",
+     "source": "https://github.com/anthropics/skills/tree/main/skills/pdf"
+    },
+    {
+     "name": "pptx",
+     "summary": "Creates, reads and edits PowerPoint presentations.",
+     "source": "https://github.com/anthropics/skills/tree/main/skills/pptx"
+    },
+    {
+     "name": "skill-creator",
+     "summary": "Creates, improves and tests Claude skills.",
+     "source": "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
+    },
+    {
+     "name": "xlsx",
+     "summary": "Creates, reads and edits spreadsheets.",
+     "source": "https://github.com/anthropics/skills/tree/main/skills/xlsx"
+    }
+   ],
+   "source": "https://github.com/anthropics/skills"
+  },
+  {
+   "name": "superpowers",
+   "summary": "Working methods for planning, testing and debugging.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "brainstorming",
+     "summary": "Works out what you really want before anything is built.",
+     "source": "https://github.com/obra/superpowers/tree/main/skills/brainstorming"
+    },
+    {
+     "name": "diagnosing-superpowers",
+     "summary": "Finds out why a Superpowers session went wrong.",
+     "source": "https://github.com/obra/superpowers/tree/main/skills/diagnosing-superpowers"
+    },
+    {
+     "name": "dispatching-parallel-agents",
+     "summary": "Splits independent tasks between several agents.",
+     "source": "https://github.com/obra/superpowers/tree/main/skills/dispatching-parallel-agents"
+    },
+    {
+     "name": "executing-plans",
+     "summary": "Carries out a written plan in the current session.",
+     "source": "https://github.com/obra/superpowers/tree/main/skills/executing-plans"
+    },
+    {
+     "name": "finishing-a-development-branch",
+     "summary": "Helps decide how to merge or hand over finished work.",
+     "source": "https://github.com/obra/superpowers/tree/main/skills/finishing-a-development-branch"
+    },
+    {
+     "name": "receiving-code-review",
+     "summary": "Checks review feedback carefully before acting on it.",
+     "source": "https://github.com/obra/superpowers/tree/main/skills/receiving-code-review"
+    },
+    {
+     "name": "requesting-code-review",
+     "summary": "Gets work reviewed before it is merged.",
+     "source": "https://github.com/obra/superpowers/tree/main/skills/requesting-code-review"
+    },
+    {
+     "name": "subagent-driven-development",
+     "summary": "Carries out a plan using a helper agent for each task.",
+     "source": "https://github.com/obra/superpowers/tree/main/skills/subagent-driven-development"
+    },
+    {
+     "name": "systematic-debugging",
+     "summary": "Finds the cause of a bug before trying fixes.",
+     "source": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging"
+    },
+    {
+     "name": "test-driven-development",
+     "summary": "Writes a failing test before writing the code.",
+     "source": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development"
+    },
+    {
+     "name": "using-git-worktrees",
+     "summary": "Keeps new work in a separate copy of the project.",
+     "source": "https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees"
+    },
+    {
+     "name": "using-superpowers",
+     "summary": "Explains how to find and use these skills.",
+     "source": "https://github.com/obra/superpowers/tree/main/skills/using-superpowers"
+    },
+    {
+     "name": "verification-before-completion",
+     "summary": "Requires proof that work is done before saying so.",
+     "source": "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion"
+    },
+    {
+     "name": "writing-plans",
+     "summary": "Turns requirements into a step-by-step build plan.",
+     "source": "https://github.com/obra/superpowers/tree/main/skills/writing-plans"
+    },
+    {
+     "name": "writing-skills",
+     "summary": "Creates, edits and tests skills.",
+     "source": "https://github.com/obra/superpowers/tree/main/skills/writing-skills"
+    }
+   ],
+   "source": "https://github.com/obra/superpowers"
+  },
+  {
+   "name": "mattpocock-skills",
+   "summary": "Matt Pocock's skills for planning and engineering work.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "ask-matt",
+     "summary": "Points you to the right skill in this plugin.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/ask-matt"
+    },
+    {
+     "name": "diagnosing-bugs",
+     "summary": "A step-by-step method for hard bugs and slowdowns.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/diagnosing-bugs"
+    },
+    {
+     "name": "grill-with-docs",
+     "summary": "Questions your plan closely and writes documents along the way.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/grill-with-docs"
+    },
+    {
+     "name": "triage",
+     "summary": "Sorts incoming issues and pull requests into clear, ready-to-do work.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/triage"
+    },
+    {
+     "name": "improve-codebase-architecture",
+     "summary": "Finds ways to simplify a project's structure and reports them visually.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/improve-codebase-architecture"
+    },
+    {
+     "name": "setup-matt-pocock-skills",
+     "summary": "Sets up a project to use these skills.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/setup-matt-pocock-skills"
+    },
+    {
+     "name": "tdd",
+     "summary": "Builds features and fixes bugs by writing the test first.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd"
+    },
+    {
+     "name": "to-spec",
+     "summary": "Turns the conversation into a written specification.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/to-spec"
+    },
+    {
+     "name": "to-tickets",
+     "summary": "Breaks a plan into small tickets and shows which depend on which.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/to-tickets"
+    },
+    {
+     "name": "wayfinder",
+     "summary": "Maps out work too big for one session as a series of decisions.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/wayfinder"
+    },
+    {
+     "name": "implement",
+     "summary": "Builds work from a specification or tickets.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/implement"
+    },
+    {
+     "name": "implement-spec",
+     "summary": "Writes the code for a finished specification and its tickets.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/implement-spec"
+    },
+    {
+     "name": "prototype",
+     "summary": "Builds a throwaway version to answer a design question.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/prototype"
+    },
+    {
+     "name": "research",
+     "summary": "Researches a question using trusted original sources and saves the findings.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/research"
+    },
+    {
+     "name": "domain-modeling",
+     "summary": "Defines a project's key terms and concepts clearly.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/domain-modeling"
+    },
+    {
+     "name": "codebase-design",
+     "summary": "A shared vocabulary for designing simple, powerful code modules.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/codebase-design"
+    },
+    {
+     "name": "code-review",
+     "summary": "Reviews changes against the project's standards and the original request.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review"
+    },
+    {
+     "name": "pr",
+     "summary": "Writes a clear pull request description.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/pr"
+    },
+    {
+     "name": "retro",
+     "summary": "Looks back on a coding session to learn from it.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/retro"
+    },
+    {
+     "name": "wizard",
+     "summary": "Creates a guided script for setup steps only a person can do.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/engineering/wizard"
+    },
+    {
+     "name": "grill-me",
+     "summary": "Interviews you to sharpen a plan or design.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me"
+    },
+    {
+     "name": "grilling",
+     "summary": "Asks tough questions to stress-test an idea.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling"
+    },
+    {
+     "name": "handoff",
+     "summary": "Summarises the conversation so another agent can continue.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/productivity/handoff"
+    },
+    {
+     "name": "teach",
+     "summary": "Teaches you a new skill or concept.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/productivity/teach"
+    },
+    {
+     "name": "to-questionnaire",
+     "summary": "Turns a decision into questions for someone else to answer.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/productivity/to-questionnaire"
+    },
+    {
+     "name": "wait-what",
+     "summary": "Asks Claude to explain its last message again, more clearly.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/productivity/wait-what"
+    },
+    {
+     "name": "writing-for-agents",
+     "summary": "Guidance for writing instructions that AI agents follow well.",
+     "source": "https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-for-agents"
+    }
+   ],
+   "source": "https://github.com/mattpocock/skills"
+  },
+  {
+   "name": "ponytail",
+   "summary": "Keeps code changes as small and simple as possible.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "ponytail",
+     "summary": "Solves each coding task with the smallest complete change.",
+     "source": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail"
+    },
+    {
+     "name": "ponytail-audit",
+     "summary": "Checks a whole project for bugs, security holes and unnecessary code.",
+     "source": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-audit"
+    },
+    {
+     "name": "ponytail-debt",
+     "summary": "Lists the shortcuts left in the code to revisit later.",
+     "source": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-debt"
+    },
+    {
+     "name": "ponytail-gain",
+     "summary": "Shows Ponytail's measured savings in code, cost and speed.",
+     "source": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-gain"
+    },
+    {
+     "name": "ponytail-help",
+     "summary": "A quick guide to Ponytail's levels and commands.",
+     "source": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-help"
+    },
+    {
+     "name": "ponytail-review",
+     "summary": "Reviews a change for correctness, safety and unneeded lines.",
+     "source": "https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-review"
+    }
+   ],
+   "source": "https://github.com/DietrichGebert/ponytail"
+  },
+  {
+   "name": "cloudflare",
+   "summary": "Builds and runs apps on Cloudflare.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "agents-sdk",
+     "summary": "Builds AI agents with Cloudflare's Agents SDK.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/agents-sdk"
+    },
+    {
+     "name": "artifacts",
+     "summary": "Works with Cloudflare Artifacts, versioned storage that works with Git.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/artifacts"
+    },
+    {
+     "name": "basin",
+     "summary": "Builds analytics and data pipelines with Cloudflare Basin.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/basin"
+    },
+    {
+     "name": "cf-cli",
+     "summary": "Uses cf, Cloudflare's main command-line tool.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/cf-cli"
+    },
+    {
+     "name": "cloudflare",
+     "summary": "Helps choose the right Cloudflare products.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/cloudflare"
+    },
+    {
+     "name": "cloudflare-app-bootstrap",
+     "summary": "Gets a Cloudflare app running on your computer.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/cloudflare-app-bootstrap"
+    },
+    {
+     "name": "cloudflare-email-service",
+     "summary": "Sets up sending and routing email through Cloudflare.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/cloudflare-email-service"
+    },
+    {
+     "name": "cloudflare-one",
+     "summary": "Sets up and reviews Cloudflare's Zero Trust network security.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/cloudflare-one"
+    },
+    {
+     "name": "cloudflare-one-migrations",
+     "summary": "Plans a move from another VPN or security service to Cloudflare One.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/cloudflare-one-migrations"
+    },
+    {
+     "name": "durable-objects",
+     "summary": "Builds apps that keep shared, live state with Durable Objects.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/durable-objects"
+    },
+    {
+     "name": "flagship",
+     "summary": "Turns features on and off with Cloudflare Flagship.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/flagship"
+    },
+    {
+     "name": "frameworks-on-cloudflare",
+     "summary": "Runs Astro, SvelteKit, Nuxt and similar sites on Cloudflare.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/frameworks-on-cloudflare"
+    },
+    {
+     "name": "gateway-workers",
+     "summary": "Runs custom code on web traffic passing through Cloudflare Gateway.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/gateway-workers"
+    },
+    {
+     "name": "k2",
+     "summary": "Works with K2, Cloudflare's durable log streams.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/k2"
+    },
+    {
+     "name": "nextjs-on-cloudflare",
+     "summary": "Runs Next.js apps on Cloudflare.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/nextjs-on-cloudflare"
+    },
+    {
+     "name": "programmable-flow-protection",
+     "summary": "Writes custom network filters against unwanted traffic.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/programmable-flow-protection"
+    },
+    {
+     "name": "sandbox-migrate-to-next",
+     "summary": "Moves Sandbox apps to the preview version.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/sandbox-migrate-to-next"
+    },
+    {
+     "name": "sandbox-next",
+     "summary": "Builds Sandbox apps on the preview version.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/sandbox-next"
+    },
+    {
+     "name": "sandbox-stable",
+     "summary": "Builds Sandbox apps on the stable version.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/sandbox-stable"
+    },
+    {
+     "name": "turnstile-spin",
+     "summary": "Adds Turnstile bot protection to a website.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/turnstile-spin"
+    },
+    {
+     "name": "web-perf",
+     "summary": "Measures and improves website speed.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/web-perf"
+    },
+    {
+     "name": "workers-best-practices",
+     "summary": "Best practices for Cloudflare Workers in production.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/workers-best-practices"
+    },
+    {
+     "name": "workers-development",
+     "summary": "Runs and debugs Workers on your computer.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/workers-development"
+    },
+    {
+     "name": "workers-profiling",
+     "summary": "Finds what uses processor time and memory in Workers.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/workers-profiling"
+    },
+    {
+     "name": "wrangler",
+     "summary": "Uses Wrangler, the command-line tool for existing Workers projects.",
+     "source": "https://github.com/cloudflare/skills/tree/main/skills/wrangler"
+    }
+   ],
+   "source": "https://github.com/cloudflare/skills"
+  },
+  {
+   "name": "ui-ux-pro-max",
+   "summary": "A searchable design library with styles, palettes and fonts.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "banner-design",
+     "summary": "Designs banners for social media, ads, websites and print.",
+     "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/banner-design"
+    },
+    {
+     "name": "brand",
+     "summary": "Defines brand voice, visual identity and messaging.",
+     "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/brand"
+    },
+    {
+     "name": "design",
+     "summary": "Covers logos, brand identity and wider design work.",
+     "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/design"
+    },
+    {
+     "name": "design-system",
+     "summary": "Sets up consistent colours, spacing, type and components.",
+     "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/design-system"
+    },
+    {
+     "name": "slides",
+     "summary": "Creates HTML presentations with charts.",
+     "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/slides"
+    },
+    {
+     "name": "ui-styling",
+     "summary": "Styles accessible interfaces with shadcn/ui and Tailwind CSS.",
+     "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/ui-styling"
+    },
+    {
+     "name": "ui-ux-pro-max",
+     "summary": "A searchable library of UI styles, palettes, fonts and guidelines.",
+     "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/main/.claude/skills/ui-ux-pro-max"
+    }
+   ],
+   "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
+   "name": "21st",
+   "summary": "Finds, builds and publishes UI components from 21st.dev.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "21st-ai",
+     "summary": "Generates and refines UI designs with 21st AI.",
+     "source": "https://github.com/21st-dev/claude-code-plugin"
+    },
+    {
+     "name": "21st-cli-use",
+     "summary": "Finds and installs components from the 21st.dev library.",
+     "source": "https://github.com/21st-dev/claude-code-plugin"
+    },
+    {
+     "name": "21st-design-sync",
+     "summary": "Publishes your project's colours and styles as a shareable theme.",
+     "source": "https://github.com/21st-dev/claude-code-plugin/tree/main/plugins/21st/skills/21st-design-sync"
+    },
+    {
+     "name": "21st-registry",
+     "summary": "Publishes and manages your own components on 21st.dev.",
+     "source": "https://github.com/21st-dev/claude-code-plugin/tree/main/plugins/21st/skills/21st-registry"
+    },
+    {
+     "name": "21st-ui-build",
+     "summary": "Builds production screens that match your project's design.",
+     "source": "https://github.com/21st-dev/claude-code-plugin"
+    },
+    {
+     "name": "21st-ui-explore",
+     "summary": "Compares several different design directions.",
+     "source": "https://github.com/21st-dev/claude-code-plugin"
+    },
+    {
+     "name": "21st-ui-review",
+     "summary": "Reviews a screen for design, accessibility and phone layout.",
+     "source": "https://github.com/21st-dev/claude-code-plugin"
+    }
+   ],
+   "source": "https://github.com/21st-dev/claude-code-plugin"
+  },
+  {
+   "name": "frontend-design",
+   "summary": "Front-end design guidance.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "frontend-design",
+     "summary": "Guides distinctive, intentional website and app design.",
+     "source": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design/skills/frontend-design"
+    }
+   ],
+   "source": "https://github.com/anthropics/claude-plugins-official"
+  },
+  {
+   "name": "unslop-design",
+   "summary": "Removes the generic AI look from apps and websites.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "unslop-design",
+     "summary": "Finds and fixes signs of AI-made design, and scores the page from 0 to 100.",
+     "source": "https://github.com/marcosnovo/unslop-design"
+    }
+   ],
+   "source": "https://github.com/marcosnovo/unslop-design"
+  },
+  {
+   "name": "unslop",
+   "summary": "Gives AI-looking screens their own character.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "unslop",
+     "summary": "Gives AI-looking screens their own character, from spacing to motion.",
+     "source": "https://github.com/heydamir/unslop/tree/main/skills/unslop"
+    }
+   ],
+   "source": "https://github.com/heydamir/unslop"
+  },
+  {
+   "name": "egm",
+   "summary": "Develops ideas and reviews documents with fresh eyes.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "egm-bootstrap",
+     "summary": "Creates README files across a project's folders.",
+     "source": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-bootstrap"
+    },
+    {
+     "name": "egm-brainstorm",
+     "summary": "Turns rough ideas into clear ones through questions.",
+     "source": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-brainstorm"
+    },
+    {
+     "name": "egm-draft",
+     "summary": "Writes a design document section by section.",
+     "source": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-draft"
+    },
+    {
+     "name": "egm-drift-report",
+     "summary": "Finds where design documents and code no longer match.",
+     "source": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-drift-report"
+    },
+    {
+     "name": "egm-lite",
+     "summary": "A short five-step version of the process for small changes.",
+     "source": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-lite"
+    },
+    {
+     "name": "egm-resolve",
+     "summary": "Works through reviewers' comments and applies fixes.",
+     "source": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-resolve"
+    },
+    {
+     "name": "egm-review",
+     "summary": "Runs a multi-stage review of a design document.",
+     "source": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-review"
+    },
+    {
+     "name": "egm-review-loop",
+     "summary": "Repeats automated reviews until a document meets the standard.",
+     "source": "https://github.com/google/elephant-goldfish-model/tree/main/skills/egm-review-loop"
+    }
+   ],
+   "source": "https://github.com/google/elephant-goldfish-model"
+  },
+  {
+   "name": "firecrawl",
+   "summary": "Searches the web, technical sources and scientific papers.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "firecrawl",
+     "summary": "Searches the web and reads pages.",
+     "source": "https://github.com/firecrawl/firecrawl-claude-plugin/tree/main/skills/firecrawl"
+    },
+    {
+     "name": "firecrawl-developer-index",
+     "summary": "Searches technical documentation and code repositories.",
+     "source": "https://github.com/firecrawl/firecrawl-claude-plugin"
+    },
+    {
+     "name": "firecrawl-research-index",
+     "summary": "Finds scientific papers and checks claims against them.",
+     "source": "https://github.com/firecrawl/firecrawl-claude-plugin"
+    }
+   ],
+   "source": "https://github.com/firecrawl/firecrawl-claude-plugin"
+  },
+  {
+   "name": "image-generation",
+   "summary": "Prompt guidance for image models.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "image-generation",
+     "summary": "Best practices for writing prompts for any image model.",
+     "source": "https://github.com/ahmedraza28/image-generation-skill/tree/main/skills/image-generation"
+    }
+   ],
+   "source": "https://github.com/ahmedraza28/image-generation-skill"
+  },
+  {
+   "name": "skill-creator",
+   "summary": "Creates and improves skills.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "skill-creator",
+     "summary": "Creates, improves and tests Claude skills.",
+     "source": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/skill-creator/skills/skill-creator"
+    }
+   ],
+   "source": "https://github.com/anthropics/claude-plugins-official"
+  },
+  {
+   "name": "claude-code-setup",
+   "summary": "Suggests ways to automate work in Claude Code.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "claude-automation-recommender",
+     "summary": "Studies a project and suggests useful Claude Code automations.",
+     "source": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup/skills/claude-automation-recommender"
+    }
+   ],
+   "source": "https://github.com/anthropics/claude-plugins-official"
+  },
+  {
+   "name": "telegram",
+   "summary": "Connects Claude Code to Telegram.",
+   "enabled": true,
+   "skills": [
+    {
+     "name": "access",
+     "summary": "Controls who can message Claude through Telegram.",
+     "source": "https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/telegram/skills/access"
+    },
+    {
+     "name": "configure",
+     "summary": "Connects a Telegram bot to Claude Code.",
+     "source": "https://github.com/anthropics/claude-plugins-official/tree/main/external_plugins/telegram/skills/configure"
+    }
+   ],
+   "source": "https://github.com/anthropics/claude-plugins-official"
+  },
+  {
+   "name": "ecc",
+   "summary": "A large toolkit for engineering teams. Installed, but turned off.",
+   "enabled": false,
+   "skills": [
+    {
+     "name": "accessibility",
+     "summary": "Design, implement, and audit accessible UI to WCAG 2.2 Level AA across Web, iOS, and Android — semantic ARIA roles and labels, accessibility traits and hints, focus…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/accessibility"
+    },
+    {
+     "name": "agent-architecture-audit",
+     "summary": "Full-stack diagnostic for agent and LLM applications.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/agent-architecture-audit"
+    },
+    {
+     "name": "agent-eval",
+     "summary": "Head-to-head comparison of coding agents (Claude Code, Aider, Codex, etc.) on custom tasks with pass rate, cost, time, and consistency metrics.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/agent-eval"
+    },
+    {
+     "name": "agent-harness-construction",
+     "summary": "Design and optimize AI agent action spaces, tool definitions, and observation formatting for higher completion rates.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/agent-harness-construction"
+    },
+    {
+     "name": "agent-introspection-debugging",
+     "summary": "Structured self-debugging workflow for AI agent failures using capture, diagnosis, contained recovery, and introspection reports.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/agent-introspection-debugging"
+    },
+    {
+     "name": "agent-payment-x402",
+     "summary": "Add x402 payment execution to AI agents with per-task budgets, spending controls, and non-custodial wallets.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/agent-payment-x402"
+    },
+    {
+     "name": "agent-runtime-gateway-smoke-test",
+     "summary": "Verify a local agent API, temporary gateway tunnel, and remote sandbox callback with a tool-free task, then restore the original app connection.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/agent-runtime-gateway-smoke-test"
+    },
+    {
+     "name": "agent-security-hardening",
+     "summary": "Security hardening guidance for AI agent frameworks that process untrusted content, invoke tools, write workspace files, manage runtime identifiers, or handle…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/agent-security-hardening"
+    },
+    {
+     "name": "agent-self-evaluation",
+     "summary": "Use after completing any non-trivial task.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/agent-self-evaluation"
+    },
+    {
+     "name": "agent-sort",
+     "summary": "Build an evidence-backed ECC install plan for a specific repo by sorting skills, commands, rules, hooks, and extras into DAILY vs LIBRARY buckets using parallel…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/agent-sort"
+    },
+    {
+     "name": "agentic-engineering",
+     "summary": "Operate as an agentic engineer using eval-first execution, decomposition, and cost-aware model routing.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/agentic-engineering"
+    },
+    {
+     "name": "agentic-os",
+     "summary": "Build persistent multi-agent operating systems on Claude Code.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/agentic-os"
+    },
+    {
+     "name": "ai-first-engineering",
+     "summary": "Engineering operating model for teams where AI agents generate a large share of implementation output.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ai-first-engineering"
+    },
+    {
+     "name": "ai-regression-testing",
+     "summary": "Regression testing strategies for AI-assisted development.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ai-regression-testing"
+    },
+    {
+     "name": "android-clean-architecture",
+     "summary": "Clean Architecture patterns for Android and Kotlin Multiplatform projects — module structure, dependency rules, UseCases, Repositories, and data layer patterns.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/android-clean-architecture"
+    },
+    {
+     "name": "angular-developer",
+     "summary": "Generates Angular code and provides architectural guidance.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/angular-developer"
+    },
+    {
+     "name": "api-connector-builder",
+     "summary": "Build a new API connector or provider by matching the target repo's existing integration pattern exactly.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/api-connector-builder"
+    },
+    {
+     "name": "api-design",
+     "summary": "REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for production APIs.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/api-design"
+    },
+    {
+     "name": "architecture-decision-records",
+     "summary": "Capture architectural decisions as numbered ADR markdown files in docs/adr/ with context, alternatives considered, consequences, and an index README.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/architecture-decision-records"
+    },
+    {
+     "name": "article-writing",
+     "summary": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/article-writing"
+    },
+    {
+     "name": "automation-audit-ops",
+     "summary": "Evidence-first automation inventory and overlap audit workflow for ECC.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/automation-audit-ops"
+    },
+    {
+     "name": "autonomous-agent-harness",
+     "summary": "Transform Claude Code into a fully autonomous agent system with persistent memory, scheduled operations, computer use, and task queuing.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/autonomous-agent-harness"
+    },
+    {
+     "name": "autonomous-loops",
+     "summary": "Patterns and architectures for autonomous Claude Code loops — from simple sequential pipelines to RFC-driven multi-agent DAG systems.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/autonomous-loops"
+    },
+    {
+     "name": "backend-patterns",
+     "summary": "Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/backend-patterns"
+    },
+    {
+     "name": "benchmark",
+     "summary": "Measure performance baselines and detect regressions across browser Core Web Vitals (LCP, INP, CLS, page weight), API endpoint latency percentiles, and build/test…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/benchmark"
+    },
+    {
+     "name": "benchmark-methodology",
+     "summary": "Score a scoped competitor set into comparable profile cards: nine weighted dimensions (positioning, voice, visual craft, offer packaging, evidence…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/benchmark-methodology"
+    },
+    {
+     "name": "benchmark-optimization-loop",
+     "summary": "Turn a user's improvement goal into a bounded benchmark-guided loop: define success and hard constraints, establish a baseline, test one-hypothesis variants, and…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/benchmark-optimization-loop"
+    },
+    {
+     "name": "bengali-nlp",
+     "summary": "Bengali (Bangla) text processing patterns including Unicode normalization, script detection, tokenization, conjunct handling, and Bangla-specific NLP best practices…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/bengali-nlp"
+    },
+    {
+     "name": "blender-motion-state-inspection",
+     "summary": "Inspects Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screenshots alone are not enough.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/blender-motion-state-inspection"
+    },
+    {
+     "name": "blueprint",
+     "summary": "Turn a one-line objective into a step-by-step construction plan for multi-session, multi-agent engineering projects: one-PR-sized steps with self-contained context…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/blueprint"
+    },
+    {
+     "name": "brand-discovery",
+     "summary": "Run a structured, resumable multi-session brand identity interview across 8 modules (purpose, positioning, audience, personality, voice, narrative, founder tension)…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/brand-discovery"
+    },
+    {
+     "name": "brand-voice",
+     "summary": "Build a source-derived writing style profile from real posts, essays, launch notes, docs, or site copy, then reuse that profile across content, outreach, and social…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/brand-voice"
+    },
+    {
+     "name": "brownfield-retrospective",
+     "summary": "Run the ECC engineering process retroactively against an existing project slice.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/brownfield-retrospective"
+    },
+    {
+     "name": "browser-qa",
+     "summary": "Run automated post-deploy UI verification with a browser automation MCP (claude-in-chrome, Playwright, or Puppeteer): console-error and Core Web Vitals smoke checks…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/browser-qa"
+    },
+    {
+     "name": "bun-runtime",
+     "summary": "Bun as runtime, package manager, bundler, and test runner.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/bun-runtime"
+    },
+    {
+     "name": "canary-watch",
+     "summary": "Monitors and verifies deployed URLs after releases by checking HTTP endpoints, SSE streams, static assets, console errors, and performance regressions after deploys…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/canary-watch"
+    },
+    {
+     "name": "carrier-relationship-management",
+     "summary": "Manage truckload, LTL, and intermodal carrier portfolios: sourcing and FMCSA vetting, freight rate and fuel-surcharge negotiation, RFPs and routing guides, carrier…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/carrier-relationship-management"
+    },
+    {
+     "name": "change-impact",
+     "summary": "Perform evidence-backed impact analysis before changing code, data, interfaces, or governance documents, then compare the planned impact with the actual diff after…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/change-impact"
+    },
+    {
+     "name": "cisco-ios-patterns",
+     "summary": "Cisco IOS and IOS-XE review patterns for show commands, config hierarchy, wildcard masks, ACL placement, interface hygiene, and safe change-window verification.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/cisco-ios-patterns"
+    },
+    {
+     "name": "ck",
+     "summary": "Persistent per-project memory for Claude Code (Context Keeper) driven by deterministic Node.js /ck commands: init, save, resume, info, list, forget, and v1-to-v2…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ck"
+    },
+    {
+     "name": "click-path-audit",
+     "summary": "Trace every user-facing button/touchpoint through its full state change sequence to find bugs where functions individually work but cancel each other out, produce…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/click-path-audit"
+    },
+    {
+     "name": "clickhouse-io",
+     "summary": "ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/clickhouse-io"
+    },
+    {
+     "name": "code-tour",
+     "summary": "Create CodeTour .tour files — persona-targeted, step-by-step walkthroughs with real file and line anchors.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/code-tour"
+    },
+    {
+     "name": "codebase-onboarding",
+     "summary": "Analyze an unfamiliar codebase and generate a structured onboarding guide with architecture map, key entry points, conventions, and a starter CLAUDE.md.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/codebase-onboarding"
+    },
+    {
+     "name": "codehealth-mcp",
+     "summary": "Real-time structural Code Health via CodeScene MCP — review before edits, verify score deltas after changes, gate commits and PRs.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/codehealth-mcp"
+    },
+    {
+     "name": "coding-standards",
+     "summary": "Baseline cross-project coding conventions for naming, readability, immutability, and code-quality review.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/coding-standards"
+    },
+    {
+     "name": "competitive-platform-analysis",
+     "summary": "Use when scoping a competitive landscape — identifying, categorising, and score-filtering a competitor set before any benchmarking begins.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/competitive-platform-analysis"
+    },
+    {
+     "name": "competitive-report-structure",
+     "summary": "Assemble scored competitor profile cards (from benchmark-methodology) into a decision-grade competitive report with landscape map, competitor tiers, benchmarking…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/competitive-report-structure"
+    },
+    {
+     "name": "compose-multiplatform-patterns",
+     "summary": "Compose Multiplatform and Jetpack Compose patterns for KMP projects — state management, navigation, theming, performance, and platform-specific UI.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/compose-multiplatform-patterns"
+    },
+    {
+     "name": "config-gc",
+     "summary": "Garbage collection for your Claude Code configuration.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/config-gc"
+    },
+    {
+     "name": "config-health",
+     "summary": "Runtime configuration integrity monitoring for Claude Code.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/config-health"
+    },
+    {
+     "name": "configure-ecc",
+     "summary": "Run the conversational ECC setup wizard inside the current harness: inventory the install, collect scope (user/project/local) and hook mode…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/configure-ecc"
+    },
+    {
+     "name": "connections-optimizer",
+     "summary": "Reorganize the user's X and LinkedIn network with review-first pruning, add/follow recommendations, and channel-specific warm outreach drafted in the user's real voice.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/connections-optimizer"
+    },
+    {
+     "name": "content-engine",
+     "summary": "Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/content-engine"
+    },
+    {
+     "name": "content-hash-cache-pattern",
+     "summary": "Cache expensive file processing results using SHA-256 content hashes — path-independent, auto-invalidating, with service layer separation.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/content-hash-cache-pattern"
+    },
+    {
+     "name": "context-and-decisions",
+     "summary": "Govern stable domain context with a narrowly scoped CONTEXT.md when needed, and route hard-to-reverse decisions to ECC's existing architecture-decision-records skill.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/context-and-decisions"
+    },
+    {
+     "name": "context-budget",
+     "summary": "Routes live context checks to the native Codex or Claude Code meter without scanning files, and performs a bounded static component audit only when explicitly requested.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/context-budget"
+    },
+    {
+     "name": "continuous-agent-loop",
+     "summary": "Patterns for continuous autonomous agent loops with quality gates, evals, and recovery controls.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/continuous-agent-loop"
+    },
+    {
+     "name": "continuous-learning",
+     "summary": "[DEPRECATED - use continuous-learning-v2] Legacy v1 stop-hook skill extractor. v2 is a strict superset with instinct-based, project-scoped, hook-reliable learning.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/continuous-learning"
+    },
+    {
+     "name": "continuous-learning-v2",
+     "summary": "Instinct-based learning system that observes sessions via hooks, creates atomic instincts with confidence scoring, and evolves them into skills/commands/agents. v2.1…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/continuous-learning-v2"
+    },
+    {
+     "name": "contract-first",
+     "summary": "Coordinate frontend/backend or service-to-service work through one authoritative machine-checkable contract (OpenAPI, AsyncAPI, Protocol Buffers, or JSON Schema), with…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/contract-first"
+    },
+    {
+     "name": "conventional-commit-review",
+     "summary": "Reviews staged changes and drafts a Conventional Commits-compliant commit message with the right type, scope, and length.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/conventional-commit-review"
+    },
+    {
+     "name": "cost-aware-llm-pipeline",
+     "summary": "Cost optimization patterns for LLM API usage — model routing by task complexity, budget tracking, retry logic, and prompt caching.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/cost-aware-llm-pipeline"
+    },
+    {
+     "name": "cost-tracking",
+     "summary": "Track and report Claude Code token usage, spending, and budgets from the local ECC cost-tracker metrics log.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/cost-tracking"
+    },
+    {
+     "name": "council",
+     "summary": "Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/council"
+    },
+    {
+     "name": "council-multi-model",
+     "summary": "Add one optional external Codex critique after the existing council has produced a decision draft.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/council-multi-model"
+    },
+    {
+     "name": "counterparty-channel-discipline",
+     "summary": "Per-channel strict prompts, mention gating, silent observation, and a communication autonomy policy for agents that sit in shared channels with external counterparties.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/counterparty-channel-discipline"
+    },
+    {
+     "name": "cpp-coding-standards",
+     "summary": "C++ coding standards based on the C++ Core Guidelines (isocpp.github.io).",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/cpp-coding-standards"
+    },
+    {
+     "name": "cpp-testing",
+     "summary": "Use only when writing/updating/fixing C++ tests, configuring GoogleTest/CTest, diagnosing failing or flaky tests, or adding coverage/sanitizers.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/cpp-testing"
+    },
+    {
+     "name": "crosspost",
+     "summary": "Multi-platform content distribution across X, LinkedIn, Threads, and Bluesky.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/crosspost"
+    },
+    {
+     "name": "csharp-testing",
+     "summary": "C# and .NET testing patterns with xUnit, FluentAssertions, mocking, integration tests, and test organization best practices.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/csharp-testing"
+    },
+    {
+     "name": "customer-billing-ops",
+     "summary": "Operate customer billing workflows such as subscriptions, refunds, churn triage, billing-portal recovery, and plan analysis using connected billing tools like Stripe.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/customer-billing-ops"
+    },
+    {
+     "name": "customs-trade-compliance",
+     "summary": "Codified customs and trade compliance expertise — HS/HTS tariff classification with GRI rules, commercial invoices and entry documentation, Incoterms 2020, FTA…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/customs-trade-compliance"
+    },
+    {
+     "name": "dart-flutter-patterns",
+     "summary": "Production-ready Dart and Flutter patterns covering null safety, immutable state with Freezed, async composition, widget architecture, state management (BLoC…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/dart-flutter-patterns"
+    },
+    {
+     "name": "dashboard-builder",
+     "summary": "Build monitoring dashboards that answer real operator questions for Grafana, SigNoz, and similar platforms.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/dashboard-builder"
+    },
+    {
+     "name": "data-scraper-agent",
+     "summary": "Build a fully automated AI-powered data collection agent for any public source — job boards, prices, news, GitHub, sports, anything.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/data-scraper-agent"
+    },
+    {
+     "name": "data-throughput-accelerator",
+     "summary": "Diagnose and accelerate large data movement — ingestion, backfill, export, ETL, warehouse loading, manifest catch-up, and table synchronization — by isolating the true…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/data-throughput-accelerator"
+    },
+    {
+     "name": "database-migrations",
+     "summary": "Safe, reversible database migration patterns: forward-only production changes, expand-contract zero-downtime renames, concurrent indexes, batched backfills, and…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/database-migrations"
+    },
+    {
+     "name": "deep-research",
+     "summary": "Produce cited research reports from multiple web sources using firecrawl and exa MCP tools — plan sub-questions, search and deep-read sources, then synthesize findings…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/deep-research"
+    },
+    {
+     "name": "deepseek-harness-setup",
+     "summary": "Install and operate Everything Claude Code (ECC) on the DeepSeek Harness (DSH): native skill roots (~/.dsh/skills, .agents/skills), the…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/deepseek-harness-setup"
+    },
+    {
+     "name": "defi-amm-security",
+     "summary": "Security checklist for Solidity AMM contracts, liquidity pools, and swap flows.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/defi-amm-security"
+    },
+    {
+     "name": "delivery-gate",
+     "summary": "Stop hook that blocks Claude from finishing until quality checks pass.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/delivery-gate"
+    },
+    {
+     "name": "deployment-patterns",
+     "summary": "Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checklists for web applications.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/deployment-patterns"
+    },
+    {
+     "name": "design-system",
+     "summary": "Generate a design system from an existing codebase or audit one for visual consistency: extract tokens (colors, typography, spacing, shadows) into design-tokens.json…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/design-system"
+    },
+    {
+     "name": "dev-team",
+     "summary": "Simulate a collaborative dev team session where multiple role-based personas (PM, Architect, Developer, QA) respond to the same problem together in one session.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/dev-team"
+    },
+    {
+     "name": "devfleet",
+     "summary": "Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktrees, monitor progress, and read structured reports.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/devfleet"
+    },
+    {
+     "name": "django-celery",
+     "summary": "Django + Celery async task patterns — configuration, task design, beat scheduling, retries, canvas workflows, monitoring, and testing.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/django-celery"
+    },
+    {
+     "name": "django-patterns",
+     "summary": "Django architecture patterns, REST API design with DRF, ORM best practices, caching, signals, middleware, and production-grade Django apps.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/django-patterns"
+    },
+    {
+     "name": "django-security",
+     "summary": "Django security best practices, authentication, authorization, CSRF protection, SQL injection prevention, XSS prevention, and secure deployment configurations.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/django-security"
+    },
+    {
+     "name": "django-tdd",
+     "summary": "Django testing strategies with pytest-django, TDD methodology, factory_boy, mocking, coverage, and testing Django REST Framework APIs.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/django-tdd"
+    },
+    {
+     "name": "django-verification",
+     "summary": "Run the full Django verification loop — environment check, mypy/ruff/black linting, migration safety, pytest with coverage targets, pip-audit and bandit security…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/django-verification"
+    },
+    {
+     "name": "dmux-workflows",
+     "summary": "Multi-agent orchestration using dmux (tmux pane manager for AI agents).",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/dmux-workflows"
+    },
+    {
+     "name": "docker-patterns",
+     "summary": "Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security, networking, volumes, and multi-service orchestration.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/docker-patterns"
+    },
+    {
+     "name": "docs-governance",
+     "summary": "Route broad documentation-governance requests to existing ECC skills and run an opt-in, read-only audit of mapped documentation roles, links, ADR indexes, and evidence…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/docs-governance"
+    },
+    {
+     "name": "documentation-lookup",
+     "summary": "Use up-to-date library and framework docs via Context7 MCP instead of training data.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/documentation-lookup"
+    },
+    {
+     "name": "dotnet-patterns",
+     "summary": "Idiomatic C# and .NET patterns, conventions, dependency injection, async/await, and best practices for building robust, maintainable .NET applications.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/dotnet-patterns"
+    },
+    {
+     "name": "dynamic-workflow-mode",
+     "summary": "Design task-local harnesses, eval gates, and reusable skill extraction for Claude dynamic workflow mode and other adaptive agent harnesses.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/dynamic-workflow-mode"
+    },
+    {
+     "name": "e2e-testing",
+     "summary": "Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/e2e-testing"
+    },
+    {
+     "name": "ecc-contribution-review",
+     "summary": "Prepare an ECC skill contribution for review by organizing repository, install-surface, cross-harness, validation, security, and commit observations into a local…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ecc-contribution-review"
+    },
+    {
+     "name": "ecc-guide",
+     "summary": "Answer questions about ECC by reading the live repo surface — agents, skills, commands, hooks, rules, install profiles, and docs — instead of memory.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ecc-guide"
+    },
+    {
+     "name": "ecc-recipes",
+     "summary": "Map a described workflow to the right ECC command group with run-order and stop condition, or browse all command-group recipe families read live from the commands…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ecc-recipes"
+    },
+    {
+     "name": "ecc-tools-cost-audit",
+     "summary": "Evidence-first ECC Tools burn and billing audit workflow.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ecc-tools-cost-audit"
+    },
+    {
+     "name": "email-ops",
+     "summary": "Evidence-first mailbox triage, drafting, send verification, and sent-mail-safe follow-up workflow for ECC.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/email-ops"
+    },
+    {
+     "name": "energy-procurement",
+     "summary": "Procure electricity and natural gas for commercial and industrial facilities: tariff and rate-schedule optimization, demand-charge mitigation, supplier RFPs…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/energy-procurement"
+    },
+    {
+     "name": "enterprise-agent-ops",
+     "summary": "Operational controls for long-lived or cloud-hosted agent systems — runtime lifecycle (start, pause, stop, restart), observability (logs, metrics, traces)…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/enterprise-agent-ops"
+    },
+    {
+     "name": "error-handling",
+     "summary": "Patterns for robust error handling across TypeScript, Python, and Go.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/error-handling"
+    },
+    {
+     "name": "esign-field-placement",
+     "summary": "Deterministic method for placing signature, date, and text fields in a web e-signature composer through a browser automation session, using a fixed signature page…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/esign-field-placement"
+    },
+    {
+     "name": "eval-harness",
+     "summary": "Eval-driven development (EDD) framework for AI coding sessions — define capability and regression evals before coding, grade with code-based, model-based, rule, or…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/eval-harness"
+    },
+    {
+     "name": "evm-token-decimals",
+     "summary": "Prevent silent decimal mismatch bugs across EVM chains.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/evm-token-decimals"
+    },
+    {
+     "name": "exa-search",
+     "summary": "Neural search via Exa MCP for web, code, and company research.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/exa-search"
+    },
+    {
+     "name": "fal-ai-media",
+     "summary": "Unified media generation via fal.ai MCP — image, video, and audio.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/fal-ai-media"
+    },
+    {
+     "name": "fastapi-patterns",
+     "summary": "FastAPI best practices covering project structure, Pydantic v2 schemas, dependency injection, async handlers, authentication, authorization, transactional service…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/fastapi-patterns"
+    },
+    {
+     "name": "finance-billing-ops",
+     "summary": "Evidence-first revenue, pricing, refunds, team-billing, and billing-model truth workflow for ECC.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/finance-billing-ops"
+    },
+    {
+     "name": "flox-environments",
+     "summary": "Create reproducible, cross-platform (macOS/Linux) development environments with Flox, a declarative Nix-based environment manager.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/flox-environments"
+    },
+    {
+     "name": "flutter-dart-code-review",
+     "summary": "Library-agnostic Flutter/Dart code review checklist covering widget best practices, state management patterns (BLoC, Riverpod, Provider, GetX, MobX, Signals), Dart…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/flutter-dart-code-review"
+    },
+    {
+     "name": "foundation-models-on-device",
+     "summary": "Apple FoundationModels framework for on-device LLM — text generation, guided generation with @Generable, tool calling, and snapshot streaming in iOS 26+.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/foundation-models-on-device"
+    },
+    {
+     "name": "frontend-a11y",
+     "summary": "Accessibility patterns for React and Next.js — semantic HTML, ARIA attributes, form labeling, keyboard navigation, focus management, and screen reader support.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/frontend-a11y"
+    },
+    {
+     "name": "frontend-design-direction",
+     "summary": "Set an ECC-specific frontend design direction for production UI work.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/frontend-design-direction"
+    },
+    {
+     "name": "frontend-patterns",
+     "summary": "Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/frontend-patterns"
+    },
+    {
+     "name": "frontend-slides",
+     "summary": "Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/frontend-slides"
+    },
+    {
+     "name": "fsharp-testing",
+     "summary": "F# testing patterns with xUnit, FsUnit, Unquote, FsCheck property-based testing, integration tests, and test organization best practices.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/fsharp-testing"
+    },
+    {
+     "name": "gan-style-harness",
+     "summary": "GAN-inspired Generator-Evaluator agent harness for building high-quality applications autonomously.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/gan-style-harness"
+    },
+    {
+     "name": "gateguard",
+     "summary": "PreToolUse fact-forcing gate that denies the first Edit/Write/Bash (including MultiEdit and NotebookEdit) attempt until the agent presents concrete facts (importers…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/gateguard"
+    },
+    {
+     "name": "generating-python-installer",
+     "summary": "Commercial-grade Python installer expert for Windows: Nuitka extreme compilation, dist slimming, DLL footprint analysis, and Inno Setup packaging to ship the smallest…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/generating-python-installer"
+    },
+    {
+     "name": "git-workflow",
+     "summary": "Git workflow patterns including branching strategies, commit conventions, keeping history clean and readable, tidying local commits before merging, merge vs rebase…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/git-workflow"
+    },
+    {
+     "name": "github-ops",
+     "summary": "GitHub repository operations, automation, and management.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/github-ops"
+    },
+    {
+     "name": "godot-patterns",
+     "summary": "Idiomatic Godot 4 GDScript patterns - static typing, scene and node design, signals, resources, autoloads, input, and lifecycle safety.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/godot-patterns"
+    },
+    {
+     "name": "godot-testing",
+     "summary": "Testing Godot 4 GDScript projects - a zero-dependency headless check scene, gdUnit4 and GUT suites, scene-runner tests, signal assertions, and CI commands.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/godot-testing"
+    },
+    {
+     "name": "golang-patterns",
+     "summary": "Idiomatic Go patterns, best practices, and conventions for building robust, efficient, and maintainable Go applications.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/golang-patterns"
+    },
+    {
+     "name": "golang-testing",
+     "summary": "Go testing patterns including table-driven tests, subtests, benchmarks, fuzzing, and test coverage.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/golang-testing"
+    },
+    {
+     "name": "google-workspace-ops",
+     "summary": "Operate across Google Drive, Docs, Sheets, and Slides as one workflow surface for plans, trackers, decks, and shared documents.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/google-workspace-ops"
+    },
+    {
+     "name": "growth-log",
+     "summary": "Write growth log entries that extract reusable patterns from completed work — root cause, transferable rule, and a recognizable signal — instead of diary-style event…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/growth-log"
+    },
+    {
+     "name": "healthcare-cdss-patterns",
+     "summary": "Clinical Decision Support System (CDSS) development patterns.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/healthcare-cdss-patterns"
+    },
+    {
+     "name": "healthcare-emr-patterns",
+     "summary": "EMR/EHR development patterns for healthcare applications.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/healthcare-emr-patterns"
+    },
+    {
+     "name": "healthcare-eval-harness",
+     "summary": "Patient safety evaluation harness for healthcare application deployments.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/healthcare-eval-harness"
+    },
+    {
+     "name": "healthcare-phi-compliance",
+     "summary": "Protected Health Information (PHI) and PII compliance patterns for healthcare applications: data classification, row-level access control, tamper-proof audit trails…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/healthcare-phi-compliance"
+    },
+    {
+     "name": "hermes-imports",
+     "summary": "Convert local Hermes operator workflows into sanitized ECC skills and release-pack artifacts.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/hermes-imports"
+    },
+    {
+     "name": "hexagonal-architecture",
+     "summary": "Design, implement, and refactor Ports & Adapters systems with clear domain boundaries, dependency inversion, and testable use-case orchestration across TypeScript…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/hexagonal-architecture"
+    },
+    {
+     "name": "hipaa-compliance",
+     "summary": "HIPAA-specific entrypoint for healthcare privacy and security work.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/hipaa-compliance"
+    },
+    {
+     "name": "homelab-network-readiness",
+     "summary": "Readiness checklist for homelab VLAN segmentation, local DNS filtering (Pi-hole, AdGuard Home), and WireGuard-style remote access.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/homelab-network-readiness"
+    },
+    {
+     "name": "homelab-network-setup",
+     "summary": "Practical home and homelab network planning for gateways, switches, access points, IP ranges, DHCP reservations, DNS, cabling, and common beginner mistakes.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/homelab-network-setup"
+    },
+    {
+     "name": "homelab-pihole-dns",
+     "summary": "Pi-hole installation, blocklist management, DNS-over-HTTPS setup, DHCP integration, local DNS records, and troubleshooting broken DNS resolution on a home network.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/homelab-pihole-dns"
+    },
+    {
+     "name": "homelab-vlan-segmentation",
+     "summary": "Segmenting home networks into VLANs for IoT, guest, trusted, and server traffic using UniFi, pfSense/OPNsense, and MikroTik — including switch trunk config, firewall…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/homelab-vlan-segmentation"
+    },
+    {
+     "name": "homelab-wireguard-vpn",
+     "summary": "WireGuard VPN server setup, peer configuration, key generation, split tunneling vs full tunnel routing, and remote access to a home network from mobile and laptop…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/homelab-wireguard-vpn"
+    },
+    {
+     "name": "hookify-rules",
+     "summary": "Create and configure hookify rules — markdown files with YAML frontmatter that match bash, file, prompt, or stop events by regex or conditions and show warn/block…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/hookify-rules"
+    },
+    {
+     "name": "i18n-sync",
+     "summary": "Translate and synchronize application JSON locale files using source-key usage, project terminology, and focused validation.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/i18n-sync"
+    },
+    {
+     "name": "inherit-legacy-style",
+     "summary": "Prevent AI style drift on legacy projects by scanning the codebase for implicit conventions, resolving conflicts with the operator one at a time, and writing an…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/inherit-legacy-style"
+    },
+    {
+     "name": "intent-driven-development",
+     "summary": "Turn ambiguous or high-impact product and engineering changes into scoped, verifiable acceptance criteria before or alongside implementation.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/intent-driven-development"
+    },
+    {
+     "name": "inventory-demand-planning",
+     "summary": "Codified demand planning expertise for multi-location retailers: demand forecasting method selection, ABC/XYZ segmentation, safety stock and reorder-point…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/inventory-demand-planning"
+    },
+    {
+     "name": "investor-materials",
+     "summary": "Create and update pitch decks, one-pagers, investor memos, accelerator applications, financial models, and fundraising materials.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/investor-materials"
+    },
+    {
+     "name": "investor-outreach",
+     "summary": "Draft cold emails, warm intro blurbs, follow-ups, update emails, and investor communications for fundraising.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/investor-outreach"
+    },
+    {
+     "name": "ios-icon-gen",
+     "summary": "Generate iOS app icons as PNG imagesets for Xcode asset catalogs from SF Symbols (5000+ Apple-native) or Iconify API (275k+ open source icons from 200+ collections).",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ios-icon-gen"
+    },
+    {
+     "name": "issue-review",
+     "summary": "Review a GitHub issue the way /code-review reviews a PR.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/issue-review"
+    },
+    {
+     "name": "iterative-retrieval",
+     "summary": "Pattern for progressively refining context retrieval to solve the subagent context problem.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/iterative-retrieval"
+    },
+    {
+     "name": "ito-baskets",
+     "summary": "Read-only Itô basket and prediction-market data skill.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ito-baskets"
+    },
+    {
+     "name": "ito-compute",
+     "summary": "Query live GPU inventory, submit an authenticated Itô fixed-rate RFQ, inspect RFQ or procurement status, revoke device credentials, and run explicitly gated node…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ito-compute"
+    },
+    {
+     "name": "ito-inference",
+     "summary": "Inspect the availability of model serving on a completed Itô compute booking and, when the canonical backend becomes available, hand off an explicitly confirmed…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ito-inference"
+    },
+    {
+     "name": "ito-training",
+     "summary": "Inspect the availability of ML training on a completed Itô compute booking and, when the canonical backend becomes available, hand off an explicitly confirmed training…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ito-training"
+    },
+    {
+     "name": "java-coding-standards",
+     "summary": "Java coding standards for Spring Boot and Quarkus services: naming, immutability, Optional usage, streams, exceptions, generics, CDI, reactive patterns, and project…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/java-coding-standards"
+    },
+    {
+     "name": "jira-integration",
+     "summary": "Retrieves Jira tickets, analyzes requirements, updates ticket status, adds comments, or transitions issues via MCP or direct REST API patterns.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/jira-integration"
+    },
+    {
+     "name": "jpa-patterns",
+     "summary": "JPA/Hibernate patterns for entity design, relationships, query optimization, transactions, auditing, indexing, pagination, and pooling in Spring Boot.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/jpa-patterns"
+    },
+    {
+     "name": "knowledge-ops",
+     "summary": "Knowledge base management, ingestion, sync, and retrieval across multiple storage layers (local files, MCP memory, vector stores, Git repos).",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/knowledge-ops"
+    },
+    {
+     "name": "kotlin-coroutines-flows",
+     "summary": "Kotlin Coroutines and Flow patterns for Android and KMP — structured concurrency, Flow operators, StateFlow, error handling, and testing.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/kotlin-coroutines-flows"
+    },
+    {
+     "name": "kotlin-exposed-patterns",
+     "summary": "JetBrains Exposed ORM patterns including DSL queries, DAO pattern, transactions, HikariCP connection pooling, Flyway migrations, and repository pattern.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/kotlin-exposed-patterns"
+    },
+    {
+     "name": "kotlin-ktor-patterns",
+     "summary": "Ktor server patterns including routing DSL, plugins, authentication, Koin DI, kotlinx.serialization, WebSockets, and testApplication testing.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/kotlin-ktor-patterns"
+    },
+    {
+     "name": "kotlin-patterns",
+     "summary": "Idiomatic Kotlin patterns, best practices, and conventions for building robust, efficient, and maintainable Kotlin applications with coroutines, null safety, and DSL…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/kotlin-patterns"
+    },
+    {
+     "name": "kotlin-testing",
+     "summary": "Kotlin testing patterns with Kotest, MockK, coroutine testing, property-based testing, and Kover coverage.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/kotlin-testing"
+    },
+    {
+     "name": "kubernetes-patterns",
+     "summary": "Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret handling, and kubectl debugging for production-grade deployments.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/kubernetes-patterns"
+    },
+    {
+     "name": "laravel-patterns",
+     "summary": "Laravel architecture patterns, routing/controllers, Eloquent ORM, service layers, queues, events, caching, and API resources for production apps.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/laravel-patterns"
+    },
+    {
+     "name": "laravel-plugin-discovery",
+     "summary": "Discover and evaluate Laravel packages via LaraPlugins.io MCP.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/laravel-plugin-discovery"
+    },
+    {
+     "name": "laravel-security",
+     "summary": "Laravel security best practices — authentication, authorization, Eloquent safety, CSRF, XSS prevention, API security, and secure deployment configurations.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/laravel-security"
+    },
+    {
+     "name": "laravel-tdd",
+     "summary": "Laravel testing strategies with PHPUnit, Pest, model factories, HTTP tests, Sanctum authentication testing, mocking, and coverage.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/laravel-tdd"
+    },
+    {
+     "name": "laravel-verification",
+     "summary": "Verification loop for Laravel projects: env checks, linting, static analysis, tests with coverage, security scans, and deployment readiness.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/laravel-verification"
+    },
+    {
+     "name": "latency-critical-systems",
+     "summary": "Optimize and verify latency-sensitive systems — realtime dashboards, market data feeds, streaming agents, execution gateways, queues, and caches — by tracking…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/latency-critical-systems"
+    },
+    {
+     "name": "lead-intelligence",
+     "summary": "AI-native lead intelligence and outreach pipeline.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/lead-intelligence"
+    },
+    {
+     "name": "leanrea",
+     "summary": "Reverse engineers shipped software with bounded local CLI inspection.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/leanrea"
+    },
+    {
+     "name": "liquid-glass-design",
+     "summary": "iOS 26 Liquid Glass design system — dynamic glass material with blur, reflection, and interactive morphing for SwiftUI, UIKit, and WidgetKit.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/liquid-glass-design"
+    },
+    {
+     "name": "living-docs-governance",
+     "summary": "Keep a long-lived project's documentation from rotting by assigning existing project docs clear constitution, map, status, and history roles, then wiring the active…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/living-docs-governance"
+    },
+    {
+     "name": "llm-trading-agent-security",
+     "summary": "Security patterns for autonomous trading agents with wallet or transaction authority.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/llm-trading-agent-security"
+    },
+    {
+     "name": "logistics-exception-management",
+     "summary": "Codified freight-exception handling expertise for shipment delays, damages, losses, shortages, and carrier disputes, with escalation protocols, carrier-specific…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/logistics-exception-management"
+    },
+    {
+     "name": "loop-design-check",
+     "summary": "Design a goal-oriented agent loop or review one for failure modes: spinning, Goodhart-gaming the verifier, or running a wrong answer to completion.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/loop-design-check"
+    },
+    {
+     "name": "mailtrap-email-integration",
+     "summary": "Guides agents through integrating transactional email sending via Mailtrap's Email API, including sandbox testing, domain verification, and API authentication.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/mailtrap-email-integration"
+    },
+    {
+     "name": "make-interfaces-feel-better",
+     "summary": "Apply concrete design-engineering details that make interfaces feel polished.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/make-interfaces-feel-better"
+    },
+    {
+     "name": "manim-video",
+     "summary": "Build reusable Manim explainers for technical concepts, graphs, system diagrams, and product walkthroughs, then hand off to the wider ECC video stack if needed.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/manim-video"
+    },
+    {
+     "name": "market-research",
+     "summary": "Conduct market research, competitive analysis, investor due diligence, and industry intelligence with source attribution and decision-oriented summaries.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/market-research"
+    },
+    {
+     "name": "marketing-campaign",
+     "summary": "End-to-end marketing campaign planning and execution.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/marketing-campaign"
+    },
+    {
+     "name": "master-agreement-generator",
+     "summary": "Generate review drafts of counterparty master agreements from one template plus a JSON spec, with role-selected clauses and a Schedule A workflow limited to the…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/master-agreement-generator"
+    },
+    {
+     "name": "mcp-dependency-review",
+     "summary": "Statically review MCP configuration for mutable package references before approval or CI, without executing discovered MCP servers.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/mcp-dependency-review"
+    },
+    {
+     "name": "mcp-server-patterns",
+     "summary": "Build MCP servers with Node/TypeScript SDK — tools, resources, prompts, Zod validation, stdio vs Streamable HTTP.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/mcp-server-patterns"
+    },
+    {
+     "name": "messages-ops",
+     "summary": "Evidence-first live messaging workflow for ECC.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/messages-ops"
+    },
+    {
+     "name": "metric-reconciliation",
+     "summary": "Reconcile two reports that disagree on the same metric before anyone acts on either number.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/metric-reconciliation"
+    },
+    {
+     "name": "ml-adoption-playbook",
+     "summary": "End-to-end methodology for AI agents and software engineers to add machine learning algorithms to existing non-ML codebases.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ml-adoption-playbook"
+    },
+    {
+     "name": "mle-workflow",
+     "summary": "Production machine-learning engineering workflow for data contracts, reproducible training, model evaluation, deployment, monitoring, and rollback.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/mle-workflow"
+    },
+    {
+     "name": "module-governance",
+     "summary": "Establish or maintain a business module's local agent instructions, domain-context links, and interface ownership when implementing a new module or changing its…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/module-governance"
+    },
+    {
+     "name": "module-regression",
+     "summary": "Govern cross-module regression in large repositories with a REGRESSION.md ledger that records each module's downstream consumers and executable acceptance command.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/module-regression"
+    },
+    {
+     "name": "motion-advanced",
+     "summary": "Advanced motion patterns for React / Next.js — drag & drop, gestures, text animations, SVG path drawing, custom hooks, imperative sequences (useAnimate), loaders, and…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/motion-advanced"
+    },
+    {
+     "name": "motion-foundations",
+     "summary": "Motion tokens, spring presets, performance rules, device adaptation, accessibility enforcement, and SSR safety for React / Next.js using motion/react.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/motion-foundations"
+    },
+    {
+     "name": "motion-patterns",
+     "summary": "Production-ready animation patterns for React / Next.js — button, modal, toast, stagger, page transitions, exit animations, scroll, and layout — built on…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/motion-patterns"
+    },
+    {
+     "name": "mybatis-patterns",
+     "summary": "MyBatis and MyBatis-Spring patterns for mapper design, XML and annotation SQL, result mapping, dynamic SQL safety, transactions, batching, pagination, and query…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/mybatis-patterns"
+    },
+    {
+     "name": "mysql-patterns",
+     "summary": "MySQL and MariaDB schema, query, indexing, transaction, replication, and connection-pool patterns for production backends.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/mysql-patterns"
+    },
+    {
+     "name": "nanoclaw-repl",
+     "summary": "Operate and extend NanoClaw, ECC's zero-dependency session-aware REPL, with persistent markdown-backed sessions and slash commands for model switching, skill loading…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/nanoclaw-repl"
+    },
+    {
+     "name": "nasiko-control-plane",
+     "summary": "Manage the experimental Nasiko CLI lifecycle through ECC — read-only status checks, consent-gated install of the pinned qualified version with dry-run preview, and…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/nasiko-control-plane"
+    },
+    {
+     "name": "nestjs-patterns",
+     "summary": "NestJS architecture patterns for modules, controllers, providers, DTO validation, guards, interceptors, config, and production-grade TypeScript backends.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/nestjs-patterns"
+    },
+    {
+     "name": "netmiko-ssh-automation",
+     "summary": "Safe Python Netmiko patterns for read-only collection, bounded batch SSH, TextFSM parsing, guarded config changes, timeouts, and network automation error handling.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/netmiko-ssh-automation"
+    },
+    {
+     "name": "network-bgp-diagnostics",
+     "summary": "Diagnostics-only BGP troubleshooting patterns for neighbor state, route exchange, prefix policy, AS path inspection, and safe evidence collection.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/network-bgp-diagnostics"
+    },
+    {
+     "name": "network-config-validation",
+     "summary": "Pre-deployment checks for router and switch configuration, including dangerous commands, duplicate addresses, subnet overlaps, stale references, management-plane risk…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/network-config-validation"
+    },
+    {
+     "name": "network-interface-health",
+     "summary": "Diagnose interface errors, drops, CRCs, duplex mismatches, flapping, speed negotiation issues, and counter trends on routers, switches, and Linux hosts.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/network-interface-health"
+    },
+    {
+     "name": "nextjs-turbopack",
+     "summary": "Next.js 16+ and Turbopack guidance — incremental Rust bundling, file-system caching, faster dev startup and HMR, Turbopack vs webpack tradeoffs, and the middleware.ts…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/nextjs-turbopack"
+    },
+    {
+     "name": "nodejs-keccak256",
+     "summary": "Prevent Ethereum hashing bugs in JavaScript and TypeScript.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/nodejs-keccak256"
+    },
+    {
+     "name": "nutrient-document-processing",
+     "summary": "Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/nutrient-document-processing"
+    },
+    {
+     "name": "nuxt4-patterns",
+     "summary": "Nuxt 4 app patterns for hydration safety, performance, route rules, lazy loading, and SSR-safe data fetching with useFetch and useAsyncData.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/nuxt4-patterns"
+    },
+    {
+     "name": "openclaw-persona-forge",
+     "summary": "为 OpenClaw AI Agent 锻造完整的龙虾灵魂方案。根据用户偏好或随机抽卡， 输出身份定位、灵魂描述(SOUL.md)、角色化底线规则、名字和头像生图提示词。 如当前环境提供已审核的生图 skill，可自动生成统一风格头像图片。 当用户需要创建、设计或定制 OpenClaw 龙虾灵魂时使用。 不适用于：微调已有…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/openclaw-persona-forge"
+    },
+    {
+     "name": "opensource-pipeline",
+     "summary": "Open-source pipeline: fork, sanitize, and package private projects for safe public release.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/opensource-pipeline"
+    },
+    {
+     "name": "operator-approval-loop",
+     "summary": "Operator approval contract with internal filing notices for agent-drafted outbound messages, hashed drafts, epoch-keyed decisions, durable delivery claims and…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/operator-approval-loop"
+    },
+    {
+     "name": "orch-add-feature",
+     "summary": "Orchestrate building a brand-new feature end to end — research, plan, TDD implementation, review, and gated commit — by delegating each phase to the matching ECC agent.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/orch-add-feature"
+    },
+    {
+     "name": "orch-build-mvp",
+     "summary": "Orchestrate bootstrapping a working MVP from a design or spec document — ingest the SDD/PRD, plan thin vertical slices, scaffold the first end-to-end slice, then drive…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/orch-build-mvp"
+    },
+    {
+     "name": "orch-change-feature",
+     "summary": "Orchestrate altering an existing, working feature to new desired behavior — update its tests to the new spec, change the implementation to match, review, and gated…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/orch-change-feature"
+    },
+    {
+     "name": "orch-fix-defect",
+     "summary": "Orchestrate fixing a bug — reproduce it as a failing regression test, fix to green, review, and gated commit — by delegating each phase to the matching ECC agent.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/orch-fix-defect"
+    },
+    {
+     "name": "orch-pipeline",
+     "summary": "Shared orchestration engine behind the orch-* skill family — the gated Research-Plan-TDD-Review-Commit pipeline, size classifier, agent and command map, and two human…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/orch-pipeline"
+    },
+    {
+     "name": "orch-refine-code",
+     "summary": "Orchestrate a behavior-preserving refactor — confirm tests are green, restructure without changing behavior, keep tests green, review, and gated commit.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/orch-refine-code"
+    },
+    {
+     "name": "osint-investigation",
+     "summary": "Sparse-clue OSINT investigation methodology for extracting overlooked leads, connecting fragmented evidence, and testing explanations across sources.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/osint-investigation"
+    },
+    {
+     "name": "parallel-execution-optimizer",
+     "summary": "Speed up a task by turning it into a dependency graph of parallel lanes with a lane matrix, batched reads and checks, write surfaces isolated by file, worktree…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/parallel-execution-optimizer"
+    },
+    {
+     "name": "perl-patterns",
+     "summary": "Modern Perl 5.36+ idioms, best practices, and conventions for building robust, maintainable Perl applications.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/perl-patterns"
+    },
+    {
+     "name": "perl-security",
+     "summary": "Comprehensive Perl security covering taint mode, input validation, safe process execution, DBI parameterized queries, web security (XSS/SQLi/CSRF), and perlcritic…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/perl-security"
+    },
+    {
+     "name": "perl-testing",
+     "summary": "Perl testing patterns using Test2::V0, Test::More, prove runner, mocking, coverage with Devel::Cover, and TDD methodology.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/perl-testing"
+    },
+    {
+     "name": "plan-canvas",
+     "summary": "Open plans and HTML artifacts in a local browser canvas where the human annotates elements, chats, and approves or requests changes without leaving the page.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/plan-canvas"
+    },
+    {
+     "name": "plan-orchestrate",
+     "summary": "Read a plan document, decompose it into steps, classify each step, and emit the ready-to-paste ECC slash command for that step, carrying the step identifier and scope…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/plan-orchestrate"
+    },
+    {
+     "name": "plankton-code-quality",
+     "summary": "Write-time code quality enforcement using Plankton — auto-formatting, linting, and Claude-powered fixes on every file edit via hooks.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/plankton-code-quality"
+    },
+    {
+     "name": "platform-factory",
+     "summary": "Build deterministic OCI images, SBOM/provenance evidence and hardened container or microVM runs from a compiled executable with the Platform Factory (pf) CLI, and keep…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/platform-factory"
+    },
+    {
+     "name": "postgres-patterns",
+     "summary": "PostgreSQL database patterns for query optimization, schema design, indexing, and security.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/postgres-patterns"
+    },
+    {
+     "name": "prediction-market-oracle-research",
+     "summary": "Research prediction markets as data sources or oracle signals for products, agents, dashboards, and corporate decision intelligence.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/prediction-market-oracle-research"
+    },
+    {
+     "name": "prediction-market-risk-review",
+     "summary": "Review prediction-market, basket, oracle, and trading-agent workflows for compliance, safety, data-quality, privacy, and execution risk.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/prediction-market-risk-review"
+    },
+    {
+     "name": "prisma-patterns",
+     "summary": "Prisma ORM patterns for TypeScript backends — schema design, query optimization, transactions, pagination, and critical traps like updateMany returning count not…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/prisma-patterns"
+    },
+    {
+     "name": "product-capability",
+     "summary": "Translate PRD intent, roadmap asks, or product discussions into an implementation-ready capability plan that exposes constraints, invariants, interfaces, and…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/product-capability"
+    },
+    {
+     "name": "product-lens",
+     "summary": "Validate the why before building through four product diagnostics — a YC-style product diagnostic that produces PRODUCT-BRIEF.md with a go/no-go recommendation, a…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/product-lens"
+    },
+    {
+     "name": "production-audit",
+     "summary": "Local-evidence production readiness audit for shipped apps, pre-launch reviews, post-merge checks, and \"what breaks in prod?\" questions without sending repo data to an…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/production-audit"
+    },
+    {
+     "name": "production-scheduling",
+     "summary": "Codified expertise for production scheduling, job sequencing, line balancing, changeover optimization, and bottleneck resolution in discrete and batch manufacturing.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/production-scheduling"
+    },
+    {
+     "name": "project-flow-ops",
+     "summary": "Operate execution flow across GitHub and Linear by triaging issues and pull requests, linking active work, and keeping GitHub public-facing while Linear remains the…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/project-flow-ops"
+    },
+    {
+     "name": "prompt-caching-strategy",
+     "summary": "Optimize LLM prompt caching hit rate to reduce API costs and improve latency.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/prompt-caching-strategy"
+    },
+    {
+     "name": "prompt-optimizer",
+     "summary": "Analyze draft prompts, detect intent and missing context, match ECC commands, skills, and agents, and output a ready-to-paste optimized prompt with diagnosis and…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/prompt-optimizer"
+    },
+    {
+     "name": "python-patterns",
+     "summary": "Pythonic idioms, PEP 8 standards, type hints, and best practices for building robust, efficient, and maintainable Python applications.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/python-patterns"
+    },
+    {
+     "name": "python-testing",
+     "summary": "Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/python-testing"
+    },
+    {
+     "name": "pytorch-patterns",
+     "summary": "PyTorch deep learning patterns and best practices for building robust, efficient, and reproducible training pipelines, model architectures, and data loading.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/pytorch-patterns"
+    },
+    {
+     "name": "quality-nonconformance",
+     "summary": "Quality control and non-conformance management for regulated manufacturing (FDA 21 CFR 820, IATF 16949, AS9100): NCR lifecycle and disposition…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/quality-nonconformance"
+    },
+    {
+     "name": "quarkus-patterns",
+     "summary": "Quarkus 3.x LTS architecture patterns with Camel for messaging, RESTful API design, CDI services, data access with Panache, and async processing.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/quarkus-patterns"
+    },
+    {
+     "name": "quarkus-security",
+     "summary": "Quarkus security implementation patterns: JWT and OIDC authentication, @RolesAllowed RBAC and SecurityIdentity checks, Bean Validation and custom validators…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/quarkus-security"
+    },
+    {
+     "name": "quarkus-tdd",
+     "summary": "Test-driven development for Quarkus 3.x LTS using JUnit 5, Mockito, REST Assured, Camel testing, and JaCoCo.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/quarkus-tdd"
+    },
+    {
+     "name": "quarkus-verification",
+     "summary": "Verification loop for Quarkus projects: build, static analysis (Checkstyle, PMD, SpotBugs), tests with JaCoCo coverage, OWASP dependency and container security scans…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/quarkus-verification"
+    },
+    {
+     "name": "rails-patterns",
+     "summary": "Ruby on Rails framework patterns for Rails 7.1+ and 8.x apps.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/rails-patterns"
+    },
+    {
+     "name": "rails-security",
+     "summary": "Ruby on Rails security practices for Rails 7.1+ and 8.x apps.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/rails-security"
+    },
+    {
+     "name": "ralphinho-rfc-pipeline",
+     "summary": "Split an RFC into a multi-agent execution DAG — decompose into work units with dependencies and acceptance tests, run research, plan, implement, test, and review per…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ralphinho-rfc-pipeline"
+    },
+    {
+     "name": "react-native-patterns",
+     "summary": "React Native and Expo app patterns — Expo Router navigation, state separation (server/client/route/form), TanStack Query data fetching with Zod, performant lists…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/react-native-patterns"
+    },
+    {
+     "name": "react-patterns",
+     "summary": "React 18/19 patterns including hooks discipline, server/client component boundaries, Suspense + error boundaries, form actions, data fetching, state management…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/react-patterns"
+    },
+    {
+     "name": "react-performance",
+     "summary": "React and Next.js performance optimization patterns adapted from Vercel Engineering's React Best Practices (https://github.com/vercel-labs/agent-skills).",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/react-performance"
+    },
+    {
+     "name": "react-testing",
+     "summary": "React component testing with React Testing Library, Vitest/Jest, MSW for network mocking, accessibility assertions with axe, and the decision boundary between…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/react-testing"
+    },
+    {
+     "name": "recsys-pipeline-architect",
+     "summary": "Design composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Scorer→Selector→SideEffect framework popularized by xAI's…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/recsys-pipeline-architect"
+    },
+    {
+     "name": "recursive-decision-ledger",
+     "summary": "Run repeated rollouts (\"Prime Gauss\" style recursive prompting) while keeping an append-only decision ledger of trials, marks, coherence checks, and promotion gates…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/recursive-decision-ledger"
+    },
+    {
+     "name": "redis-patterns",
+     "summary": "Redis data structure patterns, caching strategies, distributed locks, rate limiting, pub/sub, and connection management for production applications.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/redis-patterns"
+    },
+    {
+     "name": "regex-vs-llm-structured-text",
+     "summary": "Decision framework for parsing structured text (quizzes, forms, invoices, receipts, tables) with a hybrid regex-first pipeline — regex extraction handles 95%+ cheaply…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/regex-vs-llm-structured-text"
+    },
+    {
+     "name": "remotion-video-creation",
+     "summary": "Best practices for Remotion - Video creation in React. 29 domain-specific rules covering 3D, animations, audio, captions, charts, transitions, and more.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/remotion-video-creation"
+    },
+    {
+     "name": "repo-scan",
+     "summary": "Bootstrap pointer that installs the external repo-scan skill from a pinned, reviewable commit.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/repo-scan"
+    },
+    {
+     "name": "research-ops",
+     "summary": "Evidence-first current-state research workflow for ECC.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/research-ops"
+    },
+    {
+     "name": "returns-reverse-logistics",
+     "summary": "Codified expertise for returns authorization, receipt and inspection, disposition decisions, refund processing, fraud detection, and warranty claims management.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/returns-reverse-logistics"
+    },
+    {
+     "name": "roundhouse-x402",
+     "summary": "Discover x402-paid services and ERC-8004 agent identity via Roundhouse (open catalog, paid SQL, MCP server, rh-x402 CLI), and optionally settle through Roundhouse's…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/roundhouse-x402"
+    },
+    {
+     "name": "rules-distill",
+     "summary": "Scan skills to extract cross-cutting principles and distill them into rules — append, revise, or create new rule files.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/rules-distill"
+    },
+    {
+     "name": "rust-patterns",
+     "summary": "Idiomatic Rust patterns, ownership, error handling, traits, concurrency, and best practices for building safe, performant applications.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/rust-patterns"
+    },
+    {
+     "name": "rust-testing",
+     "summary": "Rust testing patterns including unit tests, integration tests, async testing, property-based testing, mocking, and coverage.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/rust-testing"
+    },
+    {
+     "name": "safety-guard",
+     "summary": "Guard against destructive operations with three modes: Careful intercepts dangerous commands (rm -rf, git push --force, DROP TABLE) for confirmation, Freeze locks…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/safety-guard"
+    },
+    {
+     "name": "santa-method",
+     "summary": "Multi-agent adversarial verification: two independent reviewers with the same rubric must both pass before output ships, with a fix-and-re-review convergence loop and…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/santa-method"
+    },
+    {
+     "name": "scientific-db-openalex-database",
+     "summary": "OpenAlex REST API workflows for cross-disciplinary literature search, DOI/PMID lookup, open-access links, citation counts, and reproducible search logs.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/scientific-db-openalex-database"
+    },
+    {
+     "name": "scientific-db-pubmed-database",
+     "summary": "Direct PubMed and NCBI E-utilities search workflows for biomedical literature, MeSH queries, PMID lookup, citation retrieval, and API-backed literature monitoring.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/scientific-db-pubmed-database"
+    },
+    {
+     "name": "scientific-db-uspto-database",
+     "summary": "USPTO patent and trademark data workflow for official record lookup, PatentSearch queries, TSDR checks, assignment data, and reproducible IP research logs.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/scientific-db-uspto-database"
+    },
+    {
+     "name": "scientific-pkg-gget",
+     "summary": "gget CLI and Python workflow for quick genomic database queries, sequence lookup, BLAST-style searches, enrichment checks, and reproducible bioinformatics evidence logs.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/scientific-pkg-gget"
+    },
+    {
+     "name": "scientific-thinking-literature-review",
+     "summary": "Systematic literature-review workflow for academic, biomedical, technical, and scientific topics, including search planning, source screening, synthesis, citation…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/scientific-thinking-literature-review"
+    },
+    {
+     "name": "scientific-thinking-scholar-evaluation",
+     "summary": "Structured scholarly-work evaluation for papers, proposals, literature reviews, methods sections, evidence quality, citation support, and research-writing feedback.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/scientific-thinking-scholar-evaluation"
+    },
+    {
+     "name": "search-first",
+     "summary": "Research-before-coding workflow: search npm/PyPI, MCP servers, skills, and GitHub for existing tools before writing custom code, then adopt, extend, or build.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/search-first"
+    },
+    {
+     "name": "security-bounty-hunter",
+     "summary": "Hunt for exploitable, bounty-worthy security issues in repositories.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/security-bounty-hunter"
+    },
+    {
+     "name": "security-review",
+     "summary": "Security review checklist and patterns for adding authentication, handling user input, managing secrets, creating API endpoints, or implementing payment and sensitive…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/security-review"
+    },
+    {
+     "name": "security-scan",
+     "summary": "Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection risks using AgentShield.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/security-scan"
+    },
+    {
+     "name": "seo",
+     "summary": "Audit, plan, and implement SEO improvements across technical SEO, on-page optimization, structured data, Core Web Vitals, and content strategy.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/seo"
+    },
+    {
+     "name": "short-video-distribution",
+     "summary": "Ship a finished vertical video to TikTok, YouTube Shorts, and Instagram Reels.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/short-video-distribution"
+    },
+    {
+     "name": "skill-comply",
+     "summary": "Visualize whether skills, rules, and agent definitions are actually followed — auto-generates scenarios at 3 prompt strictness levels, runs agents, classifies…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/skill-comply"
+    },
+    {
+     "name": "skill-host-compat",
+     "summary": "Lint ECC skills for Codex/Cursor-safe frontmatter and Claude-only substitutions before a skill PR.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/skill-host-compat"
+    },
+    {
+     "name": "skill-scout",
+     "summary": "Search existing local, marketplace, GitHub, and web skill sources before creating a new skill.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/skill-scout"
+    },
+    {
+     "name": "skill-stocktake",
+     "summary": "Use when auditing Claude skills and commands for quality.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/skill-stocktake"
+    },
+    {
+     "name": "social-graph-ranker",
+     "summary": "Weighted social-graph ranking for warm intro discovery, bridge scoring, and network gap analysis across X and LinkedIn.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/social-graph-ranker"
+    },
+    {
+     "name": "social-publisher",
+     "summary": "Agent-driven scheduling and publishing of social media posts across 13 platforms via SocialClaw.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/social-publisher"
+    },
+    {
+     "name": "springboot-patterns",
+     "summary": "Spring Boot architecture patterns, REST API design, layered services, data access, caching, async processing, and logging.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/springboot-patterns"
+    },
+    {
+     "name": "springboot-security",
+     "summary": "Spring Security best practices for authn/authz, validation, CSRF, secrets, headers, rate limiting, and dependency security in Java Spring Boot services.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/springboot-security"
+    },
+    {
+     "name": "springboot-tdd",
+     "summary": "Test-driven development for Spring Boot using JUnit 5, Mockito, MockMvc, Testcontainers, and JaCoCo.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/springboot-tdd"
+    },
+    {
+     "name": "springboot-verification",
+     "summary": "Run the full Spring Boot verification loop — Maven or Gradle build, SpotBugs, PMD, and Checkstyle static analysis, unit and Testcontainers integration tests with…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/springboot-verification"
+    },
+    {
+     "name": "story-lifecycle",
+     "summary": "Manage a file-based epic → story → sprint development loop without requiring an external project management tool.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/story-lifecycle"
+    },
+    {
+     "name": "strategic-compact",
+     "summary": "Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/strategic-compact"
+    },
+    {
+     "name": "swift-actor-persistence",
+     "summary": "Thread-safe data persistence in Swift using actors — in-memory cache with file-backed storage, eliminating data races by design.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/swift-actor-persistence"
+    },
+    {
+     "name": "swift-concurrency-6-2",
+     "summary": "Swift 6.2 Approachable Concurrency — single-threaded by default, @concurrent for explicit background offloading, isolated conformances for main actor types.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/swift-concurrency-6-2"
+    },
+    {
+     "name": "swift-protocol-di-testing",
+     "summary": "Protocol-based dependency injection for testable Swift code — mock file system, network, and external APIs using focused protocols and Swift Testing.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/swift-protocol-di-testing"
+    },
+    {
+     "name": "swiftui-patterns",
+     "summary": "SwiftUI architecture patterns, state management with @Observable, view composition, navigation, performance optimization, and modern iOS/macOS UI best practices.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/swiftui-patterns"
+    },
+    {
+     "name": "taste",
+     "summary": "Creative-direction layer for music videos and short-form edits in the angelcore / cloud-trance / hyperpop family — a named-genre aesthetic vocabulary, mood + color +…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/taste"
+    },
+    {
+     "name": "taste-application",
+     "summary": "Generate new video against a distilled style pack and cut it into a finished piece - plan takes from the reference's cut rhythm, generate on fal, grade with the pack's…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/taste-application"
+    },
+    {
+     "name": "taste-distillation",
+     "summary": "Measure a set of reference videos into a reusable style pack - colour grade as a 3D LUT, cut rhythm as a shot-length distribution, hero stills, screen-blend overlay…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/taste-distillation"
+    },
+    {
+     "name": "tasteforge-video",
+     "summary": "Use for file-driven multimodal image, video, and 3D-asset discovery; taste interviews; distill or apply workflows; style-pack validation; editable EDL/FCPXML export…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/tasteforge-video"
+    },
+    {
+     "name": "tdd-workflow",
+     "summary": "Test-driven development workflow: write a failing test first, watch it fail, implement the smallest change to green, then refactor with 80%+ coverage across unit…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/tdd-workflow"
+    },
+    {
+     "name": "team-agent-orchestration",
+     "summary": "Run team-based orchestration for agent squads: work items with owners and scope, agent Kanban state, branch isolation, control pane visibility, and merge gates.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/team-agent-orchestration"
+    },
+    {
+     "name": "team-builder",
+     "summary": "Interactive picker that discovers available agent personas via the claude agents command and agents/ markdown globs, groups them into domains, has the user select up…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/team-builder"
+    },
+    {
+     "name": "terminal-opener",
+     "summary": "Open an executable and its argument array in a visible terminal window through a reusable, shell-free launch plan with dry-run, JSON, capability detection, detached…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/terminal-opener"
+    },
+    {
+     "name": "terminal-ops",
+     "summary": "Evidence-first repo execution workflow for ECC.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/terminal-ops"
+    },
+    {
+     "name": "terraform-patterns",
+     "summary": "Terraform and OpenTofu infrastructure-as-code patterns for project layout, remote state, modules, variables, secrets, safe plan/apply workflows, and CI.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/terraform-patterns"
+    },
+    {
+     "name": "test-collaboration",
+     "summary": "Inventory and govern a project's test assets.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/test-collaboration"
+    },
+    {
+     "name": "tinystruct-patterns",
+     "summary": "Expert guidance for developing with the tinystruct Java framework.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/tinystruct-patterns"
+    },
+    {
+     "name": "token-budget-advisor",
+     "summary": "Offer a choice of response depth (25%/50%/75%/100%) with token estimates before answering, then answer at that level.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/token-budget-advisor"
+    },
+    {
+     "name": "token-card",
+     "summary": "Render a token-usage stat card from local Claude Code, Codex, Gemini CLI, and OpenCode session logs and commit it into the repository as a file.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/token-card"
+    },
+    {
+     "name": "typescript-patterns",
+     "summary": "TypeScript patterns for strict, type-safe, maintainable code in modern TypeScript and JavaScript applications.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/typescript-patterns"
+    },
+    {
+     "name": "ui-canvas",
+     "summary": "Preview a UI component mockup in a local browser canvas where the human directly edits it (move, resize, edit text, delete, restyle), switches mobile/desktop/custom…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ui-canvas"
+    },
+    {
+     "name": "ui-demo",
+     "summary": "Record polished UI demo videos using Playwright.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ui-demo"
+    },
+    {
+     "name": "ui-to-vue",
+     "summary": "Use when the user has UI screenshots or design exports that need batch conversion into Vue 3 components, especially with Vant, Element Plus, or Ant Design Vue.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/ui-to-vue"
+    },
+    {
+     "name": "uncloud",
+     "summary": "Use when managing an Uncloud cluster — deploying services, configuring Caddy ingress, adding static proxy routes for non-cluster devices, publishing ports, scaling…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/uncloud"
+    },
+    {
+     "name": "unified-memory",
+     "summary": "Share durable, inspectable context and handoffs between Claude, Codex, Hermes, Cursor, OpenCode, and other agents through the local ECC Memory Vault.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/unified-memory"
+    },
+    {
+     "name": "unified-notifications-ops",
+     "summary": "Operate notifications as one ECC-native workflow across GitHub, Linear, desktop alerts, hooks, and connected communication surfaces.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/unified-notifications-ops"
+    },
+    {
+     "name": "verification-loop",
+     "summary": "Verify coding changes with project-pinned build, type, lint, test, security, and diff checks.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/verification-loop"
+    },
+    {
+     "name": "video-editing",
+     "summary": "AI-assisted video editing workflows for cutting, structuring, and augmenting real footage.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/video-editing"
+    },
+    {
+     "name": "videodb",
+     "summary": "Ingest, index, search, edit, and monitor video and audio with the VideoDB Python SDK — upload from files, URLs, or RTSP feeds, build spoken and scene indexes with…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/videodb"
+    },
+    {
+     "name": "visa-doc-translate",
+     "summary": "Translate visa document images (bank deposit, employment, income, and retirement certificates; HEIC, PNG, or JPG) into English via OCR and produce a bilingual PDF…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/visa-doc-translate"
+    },
+    {
+     "name": "vite-patterns",
+     "summary": "Vite build tool patterns including config, plugins, HMR, env variables, proxy setup, SSR, library mode, dependency pre-bundling, and build optimization.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/vite-patterns"
+    },
+    {
+     "name": "vue-patterns",
+     "summary": "Vue.js 3 Composition API patterns, component architecture, reactivity best practices, Pinia state management, Vue Router navigation, and Nuxt SSR patterns.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/vue-patterns"
+    },
+    {
+     "name": "web-perimeter-owasp-2025-audit",
+     "summary": "Passive, non-destructive web perimeter security auditing mapped to OWASP Top 10:2025 surface leads, CDN Unkeyed Header Web Cache Poisoning (X-Forwarded-Host), supply…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/web-perimeter-owasp-2025-audit"
+    },
+    {
+     "name": "windows-desktop-e2e",
+     "summary": "E2E testing for Windows native desktop apps (WPF, WinForms, Win32/MFC, Qt) using pywinauto and Windows UI Automation.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/windows-desktop-e2e"
+    },
+    {
+     "name": "workspace-surface-audit",
+     "summary": "Audit the active repo, MCP servers, plugins, connectors, env surfaces, and harness setup, then recommend the highest-value ECC-native skills, hooks, agents, and…",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/workspace-surface-audit"
+    },
+    {
+     "name": "x-api",
+     "summary": "X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/x-api"
+    },
+    {
+     "name": "yoruba-localization-testing",
+     "summary": "Test Yoruba (yo) and English bilingual interfaces for tone marks, underdots, Unicode normalization, translation fallback, and accessibility.",
+     "source": "https://github.com/affaan-m/ECC/tree/main/skills/yoruba-localization-testing"
+    }
+   ],
+   "source": "https://github.com/affaan-m/ECC"
+  }
+ ]
+}

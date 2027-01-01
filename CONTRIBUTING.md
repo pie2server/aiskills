@@ -1,4 +1,4 @@
-<a name="top"></a>![Contributing to AI Skill Tree](assets/contributing-2.png)
+<a name="top"></a>![Contributing to aiskills](assets/contributing-2.png)
 
 [Home](README.md) · [All topics](README.md#browse-topics) · [Quality checklist](#what-we-look-for) · [Review process](#review-and-merge)
 
@@ -100,4 +100,4 @@ Maintainers check relevance, originality, access and placement. They may request
 
 By submitting original work for inclusion, you agree to share it under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Only submit work you have permission to license. For someone else's article or video, share the original link and credit the creator.
 
-[Back to top](#top) · [Return to AI Skill Tree](README.md)
+[Back to top](#top) · [Return to aiskills](README.md)
